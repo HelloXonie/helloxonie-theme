@@ -115,3 +115,38 @@ footer.site-footer {
 @media (max-width: 600px) {
   .entry { grid-template-columns: 1fr; row-gap: 0.3rem; }
 }
+
+.social-links {
+  display: flex;
+  gap: 0.6rem;
+  margin-top: 0.3rem;
+}
+
+.social-links a {
+  color: inherit;
+  opacity: 0.6;
+  transition: opacity 0.15s ease;
+}
+
+.social-links a:hover {
+  opacity: 1;
+}
+
+.about-page {
+  max-width: 480px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 2rem 0;
+}
+
+.about-photo img {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 4px;
+  margin-bottom: 1.5rem;
+}
+
+.about-bio {
+  font-size: 15px;
+  line-height: 1.6;
+}
