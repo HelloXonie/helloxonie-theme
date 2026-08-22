@@ -5,7 +5,7 @@
     <?php if ( have_posts() ) : ?>
       <?php while ( have_posts() ) : the_post(); ?>
         <div class="entry">
-          <p class="entry-date"><?php echo get_the_date( 'm/d/Y' ); ?></p>
+          <p class="entry-date"><?php echo get_the_date( 'm.d.Y' ); ?></p>
           <div class="entry-title"><?php the_title(); ?></div>
         </div>
       <?php endwhile; ?>
